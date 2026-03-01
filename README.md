@@ -31,9 +31,9 @@ I am a **Microbiologist and Bioinformatician** with 5 years of experience specia
 
 ### 🏆 Academic & Professional Highlights
 * **M.Sc. Microbiology (82%)** | S.I.E.S Mumbai.
-* [cite_start]**Qualified GATE 2018**.
-* [cite_start]**Published Author:** *Microbially-assisted phytoremediation toward air pollutants* (2023).
-* [cite_start]**Advanced Training:** Metagenomics & Pathogen Surveillance (Denmark Technical University).
+* **Qualified GATE 2018**.
+* **Published Author:** *Microbially-assisted phytoremediation toward air pollutants* (2023).
+* **Advanced Training:** Metagenomics & Pathogen Surveillance (Denmark Technical University).
 
 ### 📫 Connect with Me
 - 💼 **LinkedIn:** [Amitkumar Maurya](https://www.linkedin.com/in/amit-maurya-92576a95/)
